@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.5.0](https://github.com/OneSignal/onesignal-ngx/compare/2.4.4...2.5.0) (2026-12-02)
+
+### Features
+
+* add support for Identity Verification ([9db64f1](https://github.com/OneSignal/onesignal-ngx/commit/9db64f18a66cb8792434ed7308bf6121fee759d8)), references [OneSignal/web-shim-codegen#145](https://github.com/OneSignal/web-shim-codegen/issues/145) [OneSignal/web-shim-codegen#145](https://github.com/OneSignal/web-shim-codegen/issues/145) [OneSignal/web-shim-codegen#147](https://github.com/OneSignal/web-shim-codegen/issues/147) [OneSignal/web-shim-codegen#145](https://github.com/OneSignal/web-shim-codegen/issues/145)
+
 ## [2.4.4](https://github.com/OneSignal/onesignal-ngx/compare/2.4.3...2.4.4) (2026-06-25)
 
 ### Build System
