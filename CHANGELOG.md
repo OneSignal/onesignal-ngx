@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.5.1](https://github.com/OneSignal/onesignal-ngx/compare/2.5.0...2.5.1) (2026-12-22)
+
+### Documentation
+
+* lead the OneSignal intro with email (DE-710) ([#78](https://github.com/OneSignal/onesignal-ngx/issues/78)) ([cc8c2cc](https://github.com/OneSignal/onesignal-ngx/commit/cc8c2cce959586052a331210c5b1026568826617))
+
 ## [2.5.0](https://github.com/OneSignal/onesignal-ngx/compare/2.4.4...2.5.0) (2026-12-02)
 
 ### Features
