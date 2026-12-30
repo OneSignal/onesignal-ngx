@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.5.2](https://github.com/OneSignal/onesignal-ngx/compare/2.5.1...2.5.2) (2026-12-30)
+
+### Build System
+
+* bump Bun to 1.5.0 ([f3c68e3](https://github.com/OneSignal/onesignal-ngx/commit/f3c68e36969a774fb38f72641642430f61d15808))
+
 ## [2.5.1](https://github.com/OneSignal/onesignal-ngx/compare/2.5.0...2.5.1) (2026-12-22)
 
 ### Documentation
